@@ -1,0 +1,4 @@
+model,cv_auc,cv_f1_hire,cv_f1_macro,test_auc,test_f1_hire,test_f1_reject
+LogisticRegression,0.9983,0.9796,0.9499,0.9985,0.9615,0.8636
+GradientBoosting,0.9959,0.983,0.9551,0.9945,0.9785,0.9067
+RandomForest,0.9885,0.9736,0.9321,0.9868,0.9625,0.85

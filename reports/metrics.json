@@ -1,0 +1,61 @@
+{
+ "best": "LogisticRegression",
+ "main": [
+  {
+   "model": "LogisticRegression",
+   "cv_auc": 0.9983,
+   "cv_f1_hire": 0.9796,
+   "cv_f1_macro": 0.9499,
+   "test_auc": 0.9985,
+   "test_f1_hire": 0.9615,
+   "test_f1_reject": 0.8636
+  },
+  {
+   "model": "GradientBoosting",
+   "cv_auc": 0.9959,
+   "cv_f1_hire": 0.983,
+   "cv_f1_macro": 0.9551,
+   "test_auc": 0.9945,
+   "test_f1_hire": 0.9785,
+   "test_f1_reject": 0.9067
+  },
+  {
+   "model": "RandomForest",
+   "cv_auc": 0.9885,
+   "cv_f1_hire": 0.9736,
+   "cv_f1_macro": 0.9321,
+   "test_auc": 0.9868,
+   "test_f1_hire": 0.9625,
+   "test_f1_reject": 0.85
+  }
+ ],
+ "leak": [
+  {
+   "model": "RandomForest",
+   "cv_auc": 1.0,
+   "cv_f1_hire": 1.0,
+   "cv_f1_macro": 1.0,
+   "test_auc": 1.0,
+   "test_f1_hire": 1.0,
+   "test_f1_reject": 1.0
+  },
+  {
+   "model": "GradientBoosting",
+   "cv_auc": 1.0,
+   "cv_f1_hire": 1.0,
+   "cv_f1_macro": 1.0,
+   "test_auc": 1.0,
+   "test_f1_hire": 1.0,
+   "test_f1_reject": 1.0
+  },
+  {
+   "model": "LogisticRegression",
+   "cv_auc": 0.9997,
+   "cv_f1_hire": 0.9891,
+   "cv_f1_macro": 0.9723,
+   "test_auc": 0.9997,
+   "test_f1_hire": 0.9779,
+   "test_f1_reject": 0.9157
+  }
+ ]
+}
